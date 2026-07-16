@@ -1,0 +1,64 @@
+/* Hits & Munchies — Color tokens
+   80s/90s neon on black. Saturated arcade glow, Memphis-brights. */
+:root {
+  /* ---- Neon core palette (the glow signs) ---- */
+  --neon-pink:    #ff2fb3;   /* magenta "CONVENIENCE STORE" pink */
+  --neon-magenta: #ff1e7a;
+  --neon-red:     #ff2247;   /* "MUNCHIE MART" red neon */
+  --neon-orange:  #ff7a1a;
+  --neon-yellow:  #ffe600;   /* "OPEN" arrow yellow */
+  --neon-lime:    #4dff3c;   /* "OPEN" green neon */
+  --neon-mint:    #7cf0c4;   /* the HITS&MUNCHIES seafoam sign green */
+  --neon-cyan:    #1ff0ff;   /* "MUNCHIE MART" blue tube */
+  --neon-blue:    #2b6bff;
+  --neon-purple:  #b026ff;   /* blacklight violet */
+  --neon-violet:  #8a2be2;
+
+  /* ---- Ink / surfaces (the black-carpet dark) ---- */
+  --black-000:  #000000;
+  --ink-900:    #0a0710;   /* near-black w/ violet cast, main bg */
+  --ink-800:    #12101c;
+  --ink-700:    #1b1830;
+  --ink-600:    #262147;
+  --ink-500:    #38325f;
+
+  /* ---- Light / paper (striped-wall white, price-tag paper) ---- */
+  --paper-000:  #ffffff;
+  --paper-100:  #f4f0ff;
+  --paper-200:  #e6dffb;
+
+  /* ---- Neutrals for text on dark ---- */
+  --smoke-100: #efeaff;
+  --smoke-300: #c8c0e6;
+  --smoke-500: #948cb8;
+  --smoke-700: #5a5480;
+
+  /* ================= Semantic aliases ================= */
+  --bg-base:        var(--ink-900);
+  --bg-raised:      var(--ink-800);
+  --bg-sunk:        var(--black-000);
+  --surface-card:   var(--ink-800);
+  --surface-glass:  color-mix(in oklab, var(--ink-700) 70%, transparent);
+  --border-hairline: color-mix(in oklab, var(--neon-purple) 40%, transparent);
+
+  --text-strong:  var(--paper-000);
+  --text-body:    var(--smoke-100);
+  --text-muted:   var(--smoke-500);
+  --text-invert:  var(--ink-900);
+
+  /* Brand accents */
+  --brand-primary:   var(--neon-pink);
+  --brand-secondary: var(--neon-cyan);
+  --brand-tertiary:  var(--neon-mint);
+  --brand-signal:    var(--neon-yellow);
+
+  /* Semantic status (deals / stock) */
+  --status-deal:    var(--neon-yellow);
+  --status-fresh:   var(--neon-lime);
+  --status-hot:     var(--neon-red);
+  --status-info:    var(--neon-cyan);
+
+  /* Link colors — consumers add links later */
+  --link:       var(--neon-cyan);
+  --link-hover: var(--neon-mint);
+}

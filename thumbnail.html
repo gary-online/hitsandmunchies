@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="styles.css">
+<style>
+  html,body{margin:0}
+  .tile{width:1280px;height:854px;display:flex;background:var(--ink-900);font-family:var(--font-display)}
+  .main{flex:1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+  .main::before{content:"";position:absolute;inset:0;background:var(--pattern-carpet);background-size:180px 180px;opacity:.18}
+  .mark{position:relative;text-align:center;line-height:.92;padding:0 60px}
+  .mark .l1{display:block;font-size:104px;color:var(--neon-mint);text-shadow:var(--glow-mint)}
+  .mark .amp{color:var(--neon-pink);text-shadow:var(--glow-pink)}
+  .mark .l2{display:block;margin-top:26px;font-family:var(--font-body);font-weight:700;font-size:34px;letter-spacing:var(--tracking-mega);color:var(--neon-pink);text-shadow:var(--glow-pink)}
+  .strip{width:150px;display:flex;flex-direction:column}
+  .strip span{flex:1}
+</style></head>
+<body>
+  <div class="tile">
+    <div class="main"><div class="mark">
+      <span class="l1">HITS<span class="amp"> &amp; </span>MUNCHIES</span>
+      <span class="l2">THE ST PETE ORIGINAL</span>
+    </div></div>
+    <div class="strip">
+      <span style="background:var(--neon-yellow)"></span>
+      <span style="background:var(--neon-mint)"></span>
+      <span style="background:var(--neon-cyan)"></span>
+      <span style="background:var(--neon-pink)"></span>
+    </div>
+  </div>
+</body></html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Munchie Menu — Hits &amp; Munchies | Candy, Beer, Energy &amp; More</title>
+<meta name="description" content="The Munchie Menu — everything in the back cooler and candy wall. Candy, cold beer, energy drinks and water at the lowest prices in St Pete.">
+<meta property="og:title" content="Munchie Menu — Hits & Munchies">
+<meta property="og:description" content="Everything in the back cooler and candy wall. Prices this low should be illegal.">
+<meta property="og:image" content="assets/web/storefront.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0710">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237cf0c4' d='M12 1l2.9 6.9 7.1.6-5.4 4.9 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 8.5l7.1-.6z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="tokens/colors.css">
+<link rel="stylesheet" href="tokens/typography.css">
+<link rel="stylesheet" href="tokens/spacing.css">
+<link rel="stylesheet" href="tokens/effects.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+  <symbol id="i-candy" viewBox="0 0 24 24"><path d="M10 7v10.9"/><path d="M14 6.1V17"/><path d="M16 7V3a1 1 0 0 1 1.707-.707 2.5 2.5 0 0 0 2.152.717 1 1 0 0 1 1.131 1.131 2.5 2.5 0 0 0 .717 2.152A1 1 0 0 1 21 8h-4"/><path d="M16.536 7.465a5 5 0 0 0-7.072 0l-2 2a5 5 0 0 0 0 7.07 5 5 0 0 0 7.072 0l2-2a5 5 0 0 0 0-7.07"/><path d="M8 17v4a1 1 0 0 1-1.707.707 2.5 2.5 0 0 0-2.152-.717 1 1 0 0 1-1.131-1.131 2.5 2.5 0 0 0-.717-2.152A1 1 0 0 1 3 16h4"/></symbol>
+  <symbol id="i-beer" viewBox="0 0 24 24"><path d="M17 11h1a3 3 0 0 1 0 6h-1"/><path d="M9 12v6"/><path d="M13 12v6"/><path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z"/><path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  <symbol id="i-droplet" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <a class="wordmark" href="index.html" aria-label="Hits and Munchies home">
+    <span class="wm-name">Hits<span class="wm-amp"> &amp; </span>Munchies</span>
+  </a>
+  <nav>
+    <a class="navlink" href="index.html">Home</a>
+    <a class="navlink" href="deals.html">Deals</a>
+    <a class="navlink active" href="menu.html">Munchie Menu</a>
+    <a class="btn btn-sm btn-tube-cyan" href="https://maps.google.com/?q=2428+Central+Ave,+St.+Petersburg,+FL" target="_blank" rel="noopener">
+      <svg class="icon" style="width:15px;height:15px"><use href="#i-map-pin"/></svg> Visit us
+    </a>
+  </nav>
+</header>
+
+<main>
+  <section class="page-head" style="max-width:1000px;margin:0 auto">
+    <span class="badge badge-mint">Munchie Mart</span>
+    <div style="margin-top:18px">
+      <h1 class="neon neon-pink neon-h1">The Munchie Menu</h1>
+    </div>
+    <p class="page-sub">Everything in the back cooler and candy wall. Prices this low should be illegal.</p>
+  </section>
+
+  <section class="menu-grid" style="max-width:1000px;margin:0 auto;padding-left:28px;padding-right:28px">
+    <div class="card card-yellow menu-yellow">
+      <div class="card-body">
+        <div class="menu-head">
+          <svg class="icon icon-glow"><use href="#i-candy"/></svg>
+          <h2>Candy Wall</h2>
+        </div>
+        <div class="divider divider-yellow"></div>
+        <ul class="menu-list">
+          <li><span class="mi-name">Trolli Sour Brite Crawlers</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$3.49</span></li>
+          <li><span class="mi-name">Airheads Xtremes</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$2.99</span></li>
+          <li><span class="mi-name">Chamoy Rings — Watermelon</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$4.29</span></li>
+          <li><span class="mi-name">Sour Patch Kids Besties</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$3.29</span></li>
+          <li><span class="mi-name">Warheads Sour</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$2.49</span></li>
+          <li><span class="mi-name">Haribo Berries</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$3.99</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card card-cyan menu-cyan">
+      <div class="card-body">
+        <div class="menu-head">
+          <svg class="icon icon-glow"><use href="#i-beer"/></svg>
+          <h2>Cold Beer &amp; Seltzer</h2>
+        </div>
+        <div class="divider divider-cyan"></div>
+        <ul class="menu-list">
+          <li><span class="mi-name">Energy Seltzer — single</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$2.99</span></li>
+          <li><span class="mi-name">25oz Tallboy</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$4.99</span></li>
+          <li><span class="mi-name">Hard Seltzer 6-pack</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$11.99</span></li>
+          <li><span class="mi-name">Local IPA — single</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$3.49</span></li>
+          <li><span class="mi-name">Domestic 12-pack</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$14.99</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card card-lime menu-lime">
+      <div class="card-body">
+        <div class="menu-head">
+          <svg class="icon icon-glow"><use href="#i-zap"/></svg>
+          <h2>Energy &amp; Soda</h2>
+        </div>
+        <div class="divider divider-lime"></div>
+        <ul class="menu-list">
+          <li><span class="mi-name">Monster — 16oz</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$2.49</span></li>
+          <li><span class="mi-name">NOS High Performance</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$2.79</span></li>
+          <li><span class="mi-name">AriZona Tea — 23oz</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$0.99</span></li>
+          <li><span class="mi-name">Pepsi Cola — 20oz</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$1.99</span></li>
+          <li><span class="mi-name">Red Bull — 12oz</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$3.29</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card card-mint menu-mint">
+      <div class="card-body">
+        <div class="menu-head">
+          <svg class="icon icon-glow"><use href="#i-droplet"/></svg>
+          <h2>Water &amp; Basics</h2>
+        </div>
+        <div class="divider divider-mint"></div>
+        <ul class="menu-list">
+          <li><span class="mi-name">Smartwater — 1L</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$1.49</span></li>
+          <li><span class="mi-name">Pure Life — 24pk</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$5.99</span></li>
+          <li><span class="mi-name">Evian — 500ml</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$1.99</span></li>
+          <li><span class="mi-name">Ice — 5lb bag</span><span class="mi-dots" aria-hidden="true"></span><span class="mi-price">$2.99</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-cta">
+    <a class="btn btn-lg btn-primary-pink" href="deals.html">See today's deals →</a>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h2 class="neon neon-mint" style="font-size:1.4rem">Come in</h2>
+      <div class="contact">
+        <a href="https://maps.google.com/?q=2428+Central+Ave,+St.+Petersburg,+FL" target="_blank" rel="noopener"><svg class="icon"><use href="#i-map-pin"/></svg> 2428 Central Ave, St. Petersburg FL</a>
+        <span><svg class="icon"><use href="#i-clock"/></svg> Open daily · 10am – 2am</span>
+        <a href="tel:+17272584646"><svg class="icon"><use href="#i-phone"/></svg> (727) 258-4646</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="neon neon-pink" style="font-size:1.4rem">The vibe</h2>
+      <p class="vibe">Blacklight ceilings, arcade-carpet floors, neon everything. Everyone is welcome here. Keep it tasty.</p>
+    </div>
+    <div class="badges">
+      <span class="badge badge-lime">21+ for tobacco</span>
+      <span class="badge badge-outline-cyan">ATM inside</span>
+      <span class="badge badge-outline-pink">Cold beer</span>
+    </div>
+  </div>
+  <p class="footer-legal">© 2026 Hits &amp; Munchies · The St Pete Original · Must be 21+ for tobacco products.</p>
+</footer>
+
+</body>
+</html>

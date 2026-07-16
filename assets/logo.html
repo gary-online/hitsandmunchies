@@ -1,0 +1,78 @@
+<!-- @dsCard group="Brand" viewport="2000x460" name="Logo lockup" subtitle="Digitized storefront sign — the full Hits & Munchies mark" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  html,body{margin:0;background:#151515;display:flex;justify-content:center;align-items:center;min-height:100vh}
+  .panel{position:relative;width:2000px;height:440px;background:#0b0b0d;border-radius:12px;display:grid;grid-template-columns:23% 1fr 23%;align-items:center;box-shadow:0 20px 60px rgba(0,0,0,.6);overflow:hidden}
+  /* neon frame lines */
+  .panel::before{content:"";position:absolute;left:26px;right:26px;top:20px;height:3px;border-radius:3px;background:var(--neon-mint);box-shadow:0 0 8px var(--neon-mint),0 0 18px color-mix(in oklab,var(--neon-mint) 60%,transparent)}
+  .panel::after{content:"";position:absolute;left:26px;right:26px;bottom:20px;height:3px;border-radius:3px;background:var(--neon-purple);box-shadow:0 0 8px var(--neon-purple),0 0 18px color-mix(in oklab,var(--neon-purple) 60%,transparent)}
+  /* seams between the three sign boxes */
+  .seam{position:absolute;top:14px;bottom:14px;width:2px;background:rgba(255,255,255,.06)}
+  .seam.l{left:23%}.seam.r{right:23%}
+
+  .side{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:var(--font-display);z-index:1}
+  .side .line{display:flex}
+  .side span{font-size:66px;line-height:.86;padding:0 1px;transform:translateY(var(--dy,0))}
+  .nz{ /* neon tube letter: bright core + colored glow */ }
+
+  .center{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:0 10px;z-index:1}
+  .rule{display:flex;align-items:center;gap:20px;width:100%;justify-content:center}
+  .rule .txt{font-family:var(--font-body);font-weight:700;letter-spacing:.22em;font-size:40px;color:var(--neon-pink);text-shadow:0 0 6px color-mix(in oklab,var(--neon-pink) 70%,transparent);white-space:nowrap}
+  .rule .seg{height:3px;flex:1;max-width:120px;border-radius:3px}
+  .rule.top .seg{background:var(--neon-mint);box-shadow:0 0 7px var(--neon-mint)}
+  .rule.bot .seg{background:var(--neon-purple);box-shadow:0 0 7px var(--neon-purple)}
+  .word{display:flex;align-items:center;justify-content:center;font-family:'Anton',var(--font-display);line-height:.8;letter-spacing:-.01em}
+  .word .m1,.word .m2{font-size:138px;color:var(--neon-mint);text-shadow:0 0 3px #fff8,0 0 14px color-mix(in oklab,var(--neon-mint) 75%,transparent),0 0 30px color-mix(in oklab,var(--neon-mint) 45%,transparent)}
+  .word .amp{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:700;font-size:92px;color:var(--neon-purple);text-shadow:0 0 8px color-mix(in oklab,var(--neon-purple) 80%,transparent);margin:0 -4px;transform:translateY(4px)}
+</style></head>
+<body>
+  <div class="panel">
+    <div class="seam l"></div><div class="seam r"></div>
+
+    <!-- SMOKE SHOP -->
+    <div class="side" style="transform:rotate(-1deg)">
+      <div class="line">
+        <span style="color:var(--neon-red);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-red);--dy:-4px">S</span>
+        <span style="color:var(--neon-orange);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-orange);--dy:3px">M</span>
+        <span style="color:var(--neon-yellow);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-yellow);--dy:-3px">O</span>
+        <span style="color:var(--neon-red);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-red);--dy:4px">K</span>
+        <span style="color:var(--neon-orange);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-orange);--dy:-2px">E</span>
+      </div>
+      <div class="line">
+        <span style="color:var(--neon-lime);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-lime);--dy:3px">S</span>
+        <span style="color:var(--neon-orange);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-orange);--dy:-3px">H</span>
+        <span style="color:var(--neon-lime);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-lime);--dy:4px">O</span>
+        <span style="color:var(--neon-red);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-red);--dy:-2px">P</span>
+      </div>
+    </div>
+
+    <!-- CENTER -->
+    <div class="center">
+      <div class="rule top"><span class="seg"></span><span class="txt">CONVENIENCE STORE</span><span class="seg"></span></div>
+      <div class="word">
+        <span class="m1">HITS</span><span class="amp">&amp;</span><span class="m2">MUNCHIES</span>
+      </div>
+      <div class="rule bot"><span class="seg"></span><span class="txt">THE ST PETE ORIGINAL</span><span class="seg"></span></div>
+    </div>
+
+    <!-- MUNCHIE MART -->
+    <div class="side" style="transform:rotate(1deg)">
+      <div class="line">
+        <span style="color:var(--neon-yellow);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-yellow);--dy:-3px">M</span>
+        <span style="color:var(--neon-orange);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-orange);--dy:3px">U</span>
+        <span style="color:var(--neon-yellow);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-yellow);--dy:-4px">N</span>
+        <span style="color:var(--neon-red);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-red);--dy:2px">C</span>
+        <span style="color:var(--neon-yellow);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-yellow);--dy:-2px">H</span>
+        <span style="color:var(--neon-orange);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-orange);--dy:3px">I</span>
+        <span style="color:var(--neon-red);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-red);--dy:-3px">E</span>
+      </div>
+      <div class="line">
+        <span style="color:var(--neon-lime);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-lime);--dy:3px">M</span>
+        <span style="color:var(--neon-orange);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-orange);--dy:-3px">A</span>
+        <span style="color:var(--neon-lime);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-lime);--dy:4px">R</span>
+        <span style="color:var(--neon-red);text-shadow:0 0 3px #fff8,0 0 12px var(--neon-red);--dy:-2px">T</span>
+      </div>
+    </div>
+  </div>
+</body></html>

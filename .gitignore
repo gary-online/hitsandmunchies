@@ -1,0 +1,11 @@
+# Working reference material — not part of the published site
+uploads/
+scraps/
+
+# Local, machine-specific Claude Code settings
+.claude/settings.local.json
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store

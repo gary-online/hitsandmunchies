@@ -1,0 +1,26 @@
+<!-- @dsCard group="Effects" viewport="700x200" name="Neon glows" subtitle="Layered text/box glow tokens — the tube look" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  html,body{margin:0;background:var(--ink-900);font-family:var(--font-body)}
+  .wrap{padding:26px;display:flex;flex-direction:column;gap:22px}
+  .row{display:flex;gap:30px;align-items:center;flex-wrap:wrap;font-family:var(--font-display);text-transform:uppercase;font-size:26px}
+  .box{width:110px;height:44px;border-radius:var(--radius-md);background:var(--ink-800)}
+  .v{font:var(--weight-medium) 10px/1 var(--font-body);color:var(--text-muted);text-transform:none}
+  .c{display:flex;flex-direction:column;gap:6px;align-items:center}
+</style></head><body>
+<div class="wrap">
+  <div class="row">
+    <span style="color:var(--neon-pink);text-shadow:var(--glow-pink)">Pink</span>
+    <span style="color:var(--neon-cyan);text-shadow:var(--glow-cyan)">Cyan</span>
+    <span style="color:var(--neon-mint);text-shadow:var(--glow-mint)">Mint</span>
+    <span style="color:var(--neon-yellow);text-shadow:var(--glow-yellow)">Yellow</span>
+    <span style="color:var(--neon-lime);text-shadow:var(--glow-lime)">Lime</span>
+  </div>
+  <div class="row">
+    <div class="c"><div class="box" style="border:3px solid var(--neon-pink);box-shadow:var(--box-glow-pink)"></div><span class="v">box-glow-pink</span></div>
+    <div class="c"><div class="box" style="border:3px solid var(--neon-cyan);box-shadow:var(--box-glow-cyan)"></div><span class="v">box-glow-cyan</span></div>
+    <div class="c"><div class="box" style="border:3px solid var(--neon-yellow);box-shadow:var(--box-glow-yellow)"></div><span class="v">box-glow-yellow</span></div>
+  </div>
+</div>
+</body></html>

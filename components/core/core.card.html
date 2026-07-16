@@ -1,0 +1,71 @@
+<!-- @dsCard group="Components" viewport="700x560" name="Core" subtitle="Button, NeonSign, PriceTag, Badge, Card, Marquee, Wordmark, Divider" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../styles.css">
+<style>
+  html,body{margin:0;background:var(--ink-900);color:var(--text-body);font-family:var(--font-body)}
+  .wrap{padding:24px;display:flex;flex-direction:column;gap:22px}
+  .row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+  .lbl{font:var(--weight-medium) var(--text-2xs)/1 var(--font-body);letter-spacing:var(--tracking-wide);text-transform:uppercase;color:var(--text-muted);width:100%}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+</style></head>
+<body>
+  <div id="root" class="wrap"></div>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="../../_ds_bundle.js"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script type="text/babel" data-presets="react">
+    const { Button, NeonSign, PriceTag, Badge, Card, Marquee, Divider, Wordmark } = window.HitsMunchiesDesignSystem_ec6f4b;
+    function Demo(){
+      return (
+        <>
+          <div className="lbl">Wordmark</div>
+          <Wordmark size="md" />
+          <Divider accent="purple" />
+          <div className="lbl">Buttons</div>
+          <div className="row">
+            <Button variant="primary" accent="pink">Come in</Button>
+            <Button variant="tube" accent="cyan">Directions →</Button>
+            <Button variant="secondary" accent="mint">Menu</Button>
+            <Button variant="ghost" accent="yellow">Deals</Button>
+            <Button variant="primary" accent="pink" size="sm" disabled>Sold out</Button>
+          </div>
+          <div className="lbl">Neon signs</div>
+          <div className="row">
+            <NeonSign color="lime" font="display" size="2rem">Open</NeonSign>
+            <NeonSign color="cyan" size="1.9rem">Diabetes →</NeonSign>
+            <NeonSign color="pink" font="display" size="2rem">This way</NeonSign>
+          </div>
+          <div className="lbl">Badges & price tags</div>
+          <div className="row">
+            <Badge accent="lime">Fresh</Badge>
+            <Badge accent="yellow" variant="outline">Deal</Badge>
+            <Badge accent="cyan">Snacks</Badge>
+            <Badge accent="pink">Cold beer</Badge>
+            <PriceTag label="Cold beer" price={2.99} unit="12oz" size="md" />
+            <PriceTag price={4.99} unit="25oz" accent="lime" size="md" />
+          </div>
+          <div className="lbl">Cards</div>
+          <div className="grid">
+            <Card accent="cyan" texture="scanlines" interactive>
+              <NeonSign color="cyan" font="display" size="1.3rem">Munchie Mart</NeonSign>
+              <p style={{margin:'8px 0 0',fontSize:'var(--text-sm)'}}>Snacks, soda, candy, cold beer.</p>
+            </Card>
+            <Card accent="pink" texture="carpet" interactive>
+              <NeonSign color="pink" font="display" size="1.3rem">Smoke Shop</NeonSign>
+              <p style={{margin:'8px 0 0',fontSize:'var(--text-sm)'}}>Glass, papers, and more.</p>
+            </Card>
+          </div>
+          <div className="lbl">Marquee</div>
+          <Marquee accent="yellow" speed={22}>
+            <span>Lowest prices in St Pete</span>
+            <span>Cold beer $2.99</span>
+            <span>Open till 2am</span>
+          </Marquee>
+        </>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById('root')).render(<Demo/>);
+  </script>
+</body></html>

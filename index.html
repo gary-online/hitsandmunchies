@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hits &amp; Munchies — Smoke Shop &amp; Munchie Mart | The St Pete Original</title>
+<meta name="description" content="Smoke shop up front, Munchie Mart in the back. Lowest prices in St Pete — snacks, cold beer, candy & everything you forgot. 2428 Central Ave, St. Petersburg FL.">
+<meta property="og:title" content="Hits & Munchies — The St Pete Original">
+<meta property="og:description" content="Smoke shop up front, Munchie Mart in the back. Lowest prices in town.">
+<meta property="og:image" content="assets/web/storefront.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0a0710">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%237cf0c4' d='M12 1l2.9 6.9 7.1.6-5.4 4.9 1.6 7-6.2-3.8-6.2 3.8 1.6-7L2 8.5l7.1-.6z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="tokens/colors.css">
+<link rel="stylesheet" href="tokens/typography.css">
+<link rel="stylesheet" href="tokens/spacing.css">
+<link rel="stylesheet" href="tokens/effects.css">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<!-- Lucide icons (ISC license), inlined as symbols -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+  <symbol id="i-cigarette" viewBox="0 0 24 24"><path d="M17 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h14"/><path d="M18 8c0-2.5-2-2.5-2-5"/><path d="M21 16a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M22 8c0-2.5-2-2.5-2-5"/><path d="M7 12v4"/></symbol>
+  <symbol id="i-candy" viewBox="0 0 24 24"><path d="M10 7v10.9"/><path d="M14 6.1V17"/><path d="M16 7V3a1 1 0 0 1 1.707-.707 2.5 2.5 0 0 0 2.152.717 1 1 0 0 1 1.131 1.131 2.5 2.5 0 0 0 .717 2.152A1 1 0 0 1 21 8h-4"/><path d="M16.536 7.465a5 5 0 0 0-7.072 0l-2 2a5 5 0 0 0 0 7.07 5 5 0 0 0 7.072 0l2-2a5 5 0 0 0 0-7.07"/><path d="M8 17v4a1 1 0 0 1-1.707.707 2.5 2.5 0 0 0-2.152-.717 1 1 0 0 1-1.131-1.131 2.5 2.5 0 0 0-.717-2.152A1 1 0 0 1 3 16h4"/></symbol>
+  <symbol id="i-beer" viewBox="0 0 24 24"><path d="M17 11h1a3 3 0 0 1 0 6h-1"/><path d="M9 12v6"/><path d="M13 12v6"/><path d="M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z"/><path d="M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <a class="wordmark" href="index.html" aria-label="Hits and Munchies home">
+    <span class="wm-name">Hits<span class="wm-amp"> &amp; </span>Munchies</span>
+  </a>
+  <nav>
+    <a class="navlink active" href="index.html">Home</a>
+    <a class="navlink" href="deals.html">Deals</a>
+    <a class="navlink" href="menu.html">Munchie Menu</a>
+    <a class="btn btn-sm btn-tube-cyan" href="https://maps.google.com/?q=2428+Central+Ave,+St.+Petersburg,+FL" target="_blank" rel="noopener">
+      <svg class="icon" style="width:15px;height:15px"><use href="#i-map-pin"/></svg> Visit us
+    </a>
+  </nav>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-bg" style="background-image:linear-gradient(color-mix(in oklab, var(--ink-900) 78%, transparent), var(--ink-900)), url('assets/web/hero-home.jpg')" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <span class="badge badge-pink">The St Pete Original</span>
+      <div class="hero-logo">
+        <img src="assets/logo.png" alt="Hits & Munchies — Convenience Store — The St Pete Original — Smoke Shop — Munchie Mart" width="2000" height="440">
+      </div>
+      <p class="hero-sub">Smoke shop up front, Munchie Mart in the back. <strong>Lowest prices in town</strong> — snacks, cold beer, candy &amp; everything you forgot.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-lg btn-primary-pink" href="deals.html">See the deals</a>
+        <a class="btn btn-lg btn-tube-cyan" href="menu.html">Munchie menu →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Yellow scrolling marquee -->
+  <div class="marquee" aria-label="Store highlights ticker">
+    <div class="marquee-track">
+      <div class="marquee-strip" aria-hidden="false">
+        <span>Lowest prices in St Pete</span><span class="marquee-star">★</span>
+        <span>Cold beer $2.99</span><span class="marquee-star">★</span>
+        <span>Open till 2am</span><span class="marquee-star">★</span>
+        <span>2428 Central Ave</span><span class="marquee-star">★</span>
+        <span>Everyone is welcome</span><span class="marquee-star">★</span>
+      </div>
+      <div class="marquee-strip" aria-hidden="true">
+        <span>Lowest prices in St Pete</span><span class="marquee-star">★</span>
+        <span>Cold beer $2.99</span><span class="marquee-star">★</span>
+        <span>Open till 2am</span><span class="marquee-star">★</span>
+        <span>2428 Central Ave</span><span class="marquee-star">★</span>
+        <span>Everyone is welcome</span><span class="marquee-star">★</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Categories -->
+  <section class="container section">
+    <h2 class="neon neon-cyan" style="font-size:1.9rem">What we stock</h2>
+    <p class="section-sub">Two stores in one. Come in — turn left for hits, right for munchies.</p>
+    <div class="cat-grid">
+      <div class="card card-pink card-hover cat-card cat-pink">
+        <div class="texture-scanlines" aria-hidden="true"></div>
+        <div class="card-body">
+          <svg class="icon icon-glow"><use href="#i-cigarette"/></svg>
+          <h3>Smoke Shop</h3>
+          <p>Glass, papers, wraps, vapes &amp; more.</p>
+        </div>
+      </div>
+      <div class="card card-yellow card-hover cat-card cat-yellow">
+        <div class="texture-scanlines" aria-hidden="true"></div>
+        <div class="card-body">
+          <svg class="icon icon-glow"><use href="#i-candy"/></svg>
+          <h3>Candy Wall</h3>
+          <p>Trolli, Airheads, Chamoy — the good stuff.</p>
+        </div>
+      </div>
+      <div class="card card-cyan card-hover cat-card cat-cyan">
+        <div class="texture-scanlines" aria-hidden="true"></div>
+        <div class="card-body">
+          <svg class="icon icon-glow"><use href="#i-beer"/></svg>
+          <h3>Cold Beer</h3>
+          <p>Ice-cold singles, packs &amp; seltzers.</p>
+        </div>
+      </div>
+      <div class="card card-lime card-hover cat-card cat-lime">
+        <div class="texture-scanlines" aria-hidden="true"></div>
+        <div class="card-body">
+          <svg class="icon icon-glow"><use href="#i-zap"/></svg>
+          <h3>Energy &amp; Soda</h3>
+          <p>Monster, AriZona, Pepsi, waters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Today's steal -->
+  <section class="container" style="padding-top:40px;padding-bottom:20px">
+    <div class="card card-yellow card-flat">
+      <div class="texture-carpet" aria-hidden="true"></div>
+      <div class="card-body steal-row">
+        <div>
+          <h2 class="neon neon-yellow" style="font-size:1.7rem">Today's steal</h2>
+          <p>Ice-cold energy seltzers. Grab one for the road.</p>
+        </div>
+        <span class="pricetag pricetag-yellow pricetag-lg">
+          <span class="pt-label">12oz can</span>
+          <span class="pt-price"><span class="pt-s">$</span><span class="pt-d">2</span><span class="pt-s">.99</span></span>
+          <span class="pt-unit">or 4.99 / 25oz</span>
+        </span>
+        <a class="btn btn-lg btn-primary-yellow" href="deals.html">All deals</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h2 class="neon neon-mint" style="font-size:1.4rem">Come in</h2>
+      <div class="contact">
+        <a href="https://maps.google.com/?q=2428+Central+Ave,+St.+Petersburg,+FL" target="_blank" rel="noopener"><svg class="icon"><use href="#i-map-pin"/></svg> 2428 Central Ave, St. Petersburg FL</a>
+        <span><svg class="icon"><use href="#i-clock"/></svg> Open daily · 10am – 2am</span>
+        <a href="tel:+17272584646"><svg class="icon"><use href="#i-phone"/></svg> (727) 258-4646</a>
+      </div>
+    </div>
+    <div>
+      <h2 class="neon neon-pink" style="font-size:1.4rem">The vibe</h2>
+      <p class="vibe">Blacklight ceilings, arcade-carpet floors, neon everything. Everyone is welcome here. Keep it tasty.</p>
+    </div>
+    <div class="badges">
+      <span class="badge badge-lime">21+ for tobacco</span>
+      <span class="badge badge-outline-cyan">ATM inside</span>
+      <span class="badge badge-outline-pink">Cold beer</span>
+    </div>
+  </div>
+  <p class="footer-legal">© 2026 Hits &amp; Munchies · The St Pete Original · Must be 21+ for tobacco products.</p>
+</footer>
+
+</body>
+</html>

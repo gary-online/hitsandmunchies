@@ -1,0 +1,19 @@
+<!-- @dsCard group="Effects" viewport="700x220" name="Signature patterns" subtitle="Arcade carpet, Beetlejuice stripes, laser grid" -->
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><link rel="stylesheet" href="../styles.css">
+<style>
+  html,body{margin:0;background:var(--ink-900);font-family:var(--font-body)}
+  .wrap{padding:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .c{display:flex;flex-direction:column;gap:8px}
+  .p{height:120px;border-radius:var(--radius-md);border:1px solid rgba(255,255,255,.1)}
+  .v{font:var(--weight-medium) 10px/1 var(--font-body);color:var(--text-muted)}
+  .carpet{background:var(--ink-900) var(--pattern-carpet);background-size:var(--pattern-carpet-size)}
+  .stripes{background:var(--pattern-stripes)}
+  .grid{background:var(--ink-900) var(--pattern-grid);background-size:var(--pattern-grid-size)}
+</style></head><body>
+<div class="wrap">
+  <div class="c"><div class="p carpet"></div><span class="v">--pattern-carpet</span></div>
+  <div class="c"><div class="p stripes"></div><span class="v">--pattern-stripes</span></div>
+  <div class="c"><div class="p grid"></div><span class="v">--pattern-grid</span></div>
+</div>
+</body></html>

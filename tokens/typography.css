@@ -1,0 +1,45 @@
+/* Hits & Munchies — Typography tokens */
+:root {
+  /* Families */
+  --font-neon:    'Monoton', 'Bungee', system-ui, sans-serif;   /* glowing tube headlines, sparingly */
+  --font-display: 'Bungee', 'Archivo', system-ui, sans-serif;   /* chunky arcade signage / headers */
+  --font-body:    'Space Grotesk', system-ui, sans-serif;       /* UI + body copy */
+  --font-price:   'Archivo', 'Space Grotesk', system-ui, sans-serif; /* fat price numerals / tags */
+
+  /* Type scale (1.25 major-third, 16px base) */
+  --text-2xs:  0.694rem;   /* 11px */
+  --text-xs:   0.8rem;     /* 12.8px */
+  --text-sm:   0.9rem;     /* 14.4px */
+  --text-md:   1rem;       /* 16px */
+  --text-lg:   1.25rem;    /* 20px */
+  --text-xl:   1.563rem;   /* 25px */
+  --text-2xl:  1.953rem;   /* 31px */
+  --text-3xl:  2.441rem;   /* 39px */
+  --text-4xl:  3.052rem;   /* 49px */
+  --text-5xl:  3.815rem;   /* 61px */
+  --text-6xl:  4.768rem;   /* 76px */
+
+  /* Weights */
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-bold:   700;
+  --weight-black:  900;
+
+  /* Line heights */
+  --leading-tight:  1.05;
+  --leading-snug:   1.2;
+  --leading-normal: 1.5;
+
+  /* Tracking — signage runs wide, display tucks tight */
+  --tracking-tight:  -0.01em;
+  --tracking-normal: 0;
+  --tracking-wide:   0.08em;
+  --tracking-mega:   0.18em;   /* "THE ST PETE ORIGINAL" caps */
+
+  /* Semantic roles */
+  --role-hero:    var(--weight-normal) var(--text-6xl)/var(--leading-tight) var(--font-neon);
+  --role-h1:      var(--weight-normal) var(--text-4xl)/var(--leading-snug) var(--font-display);
+  --role-h2:      var(--weight-normal) var(--text-2xl)/var(--leading-snug) var(--font-display);
+  --role-body:    var(--weight-normal) var(--text-md)/var(--leading-normal) var(--font-body);
+  --role-caption: var(--weight-medium) var(--text-xs)/var(--leading-normal) var(--font-body);
+}
